@@ -1,0 +1,12 @@
+create a simple electron app to find audio loops in sound files.
+
+the goal is to input an audio file (any format)
+the user will should be able to see the audio waveform/spectral view (depending on button selection)
+ask roughly what should be the length of the output loop (in seconds)
+and what kind of file it is: ambient or musical (for now only support will be ambient)
+ask if the user wants to preselect a region or automatic
+    let them select a region by click on the wave form and with the mouse region select, use that region to find spots
+from those spots do the magic, copy regions, fade in and out to make a perfect loopable sound with the characteristics of the original file but perfecly loopable
+select output as wav or mp3 and convert if necessary
+
+use opensource libraries ffmpeg ffplay
